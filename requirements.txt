@@ -1,0 +1,11 @@
+tensorflow
+keras
+pandas
+numpy
+tqdm
+opencv-contrib-python-headless
+notebook
+scikit-learn
+streamlit_option_menu
+cohere
+dotenv
